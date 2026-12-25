@@ -1,0 +1,41 @@
+{
+  "name": "magpie-openuncensored",
+  "version": "0.1.0",
+  "description": "OpenUncensored provider plugin for magpie and OpenCode: prepaid ou- API key, native Chat Completions, live /v1/models with pricing, /v1/credits USD balance, and optional ZDR-only routing.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "magpie-plugin",
+    "openuncensored",
+    "abliterated"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/incredible404-rgb/magpie-openuncensored"
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "magpie": {
+    "name": "OpenUncensored",
+    "icon": "https://openuncensored.com/icon.svg",
+    "maxConcurrency": 32,
+    "summary": {
+      "en": "OpenUncensored (api.openuncensored.com/v1) via native Chat Completions: ou- key sign-in, live /v1/models with pricing, /v1/credits USD balance, and optional ZDR-only routing.",
+      "zh": "接入 OpenUncensored（api.openuncensored.com/v1）原生 Chat Completions：ou- 密钥登录、实时拉取模型与单价、查询 /v1/credits 美元余额，并支持可选仅 ZDR 路由。"
+    }
+  }
+}
